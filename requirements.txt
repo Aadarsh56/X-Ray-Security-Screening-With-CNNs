@@ -1,0 +1,25 @@
+# Core Deep Learning
+torch
+torchvision
+
+# Web Application Framework
+streamlit
+
+# Data Handling & Scientific Computing
+numpy
+pandas
+
+# Image Processing
+opencv-python-headless
+Pillow
+
+# Metrics and Visualization
+torchmetrics
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+
+# Data Source (for reproducibility of training)
+kagglehub
