@@ -92,7 +92,7 @@ A **Streamlit-based interface** allows users to:
 <img width="1919" height="946" alt="Screenshot 2026-01-24 145956" src="https://github.com/user-attachments/assets/e548109f-26bd-4bee-a895-8078a5a902f5" />
 <img width="1919" height="856" alt="Screenshot 2026-01-24 150016" src="https://github.com/user-attachments/assets/eeb50a64-3bb0-4964-b591-0e6a1170c2ef" />
 <img width="1919" height="869" alt="Screenshot 2026-01-24 150035" src="https://github.com/user-attachments/assets/47e3a3be-2512-4287-a429-e1802835a856" />
-<img width="1919" height="945" alt="Screenshot 2026-01-24 150049" src="https://github.com/user-attachments/assets/b936cd22-8617-454e-b1d0-6978fafbe5b2" />
+<img width="1919" height="861" alt="Screenshot 2026-01-24 150049" src="https://github.com/user-attachments/assets/ff731757-c8b6-47ef-9c3e-ef076bb45880" />
 <img width="1918" height="857" alt="Screenshot 2026-01-24 150113" src="https://github.com/user-attachments/assets/d808d94c-03b4-47dc-a8fd-9d39297008e0" />
 <img width="1919" height="871" alt="Screenshot 2026-01-24 150128" src="https://github.com/user-attachments/assets/e1e6c586-b684-4d10-82bf-432c14cb9447" />
 
