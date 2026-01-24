@@ -23,3 +23,4 @@ tqdm
 
 # Data Source (for reproducibility of training)
 kagglehub
+huggingface-hub
