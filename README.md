@@ -1,3 +1,5 @@
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-brightgreen)](https://aadarsh56-x-ray-security-screening-with-cnns-app-ulbx7f.streamlit.app/)
+
 # 🛡️ Multi-Modal X-Ray Threat Detection System
 
 An **Applied Deep Learning project** that detects prohibited items in X-ray baggage scans using **dual-view geometry** and **multi-modal feature fusion**, deployed as an interactive **Streamlit application**.
