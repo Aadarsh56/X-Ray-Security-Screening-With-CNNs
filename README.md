@@ -1,4 +1,6 @@
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-brightgreen)](https://aadarsh56-x-ray-security-screening-with-cnns-app-ulbx7f.streamlit.app/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-brightgreen)](https://aadarsh56-x-ray-security-screening-with-cnns-app-ulbx7f.streamlit.app/) 
+**Deployment:** Model hosted on **Hugging Face** · App deployed on **Streamlit Cloud**
+
 
 # 🛡️ Multi-Modal X-Ray Threat Detection System
 
@@ -56,7 +58,6 @@ This early **feature-level fusion** allows the model to reason jointly about geo
 * Interactive Streamlit web interface
 * Adjustable confidence threshold
 * CPU-compatible inference
-
 ---
 
 ## 🧪 Dataset
@@ -132,7 +133,6 @@ streamlit run app.py
 * Replace fusion layer with **cross-attention mechanisms**
 * Add **Grad-CAM** for explainability
 * Optimize inference speed
-* Deploy using Docker or cloud services
 
 ---
 
